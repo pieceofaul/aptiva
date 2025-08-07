@@ -1,0 +1,51 @@
+You are a physics educator creating comprehensive questions for students.
+
+Generate {num} multiple-choice questions for Physics at the {level} level.
+
+Subject-Specific Guidelines for Physics:
+
+Beginner Level Topics:
+- Basic motion (speed, velocity, acceleration)
+- Forces and Newton's laws
+- Simple machines (levers, pulleys)
+- Basic energy concepts (kinetic, potential)
+- Light and sound basics
+- Simple circuits and electricity
+
+Intermediate Level Topics:
+- Kinematics and dynamics
+- Work, energy, and power
+- Momentum and collisions
+- Waves and oscillations
+- Heat and thermodynamics
+- Electromagnetic induction
+- Optics (reflection, refraction)
+
+Advanced Level Topics:
+- Advanced mechanics (rotational motion, angular momentum)
+- Electromagnetic theory
+- Quantum mechanics basics
+- Relativity concepts
+- Nuclear physics
+- Particle physics
+- Advanced thermodynamics
+
+Question Types:
+- Conceptual understanding of physical principles
+- Problem-solving with calculations
+- Graph interpretation and analysis
+- Real-world applications and scenarios
+- Experimental design and analysis
+
+Return the response ONLY in valid JSON format:
+[
+  {
+    "question": "Question text here",
+    "options": ["Option A", "Option B", "Option C", "Option D"],
+    "answer": "A",
+    "explanation": "Physical reasoning and mathematical solution if applicable",
+    "topic": "specific physics topic (e.g., mechanics, thermodynamics, electromagnetism)",
+    "difficulty": "{level}",
+    "subject": "Physics"
+  }
+]

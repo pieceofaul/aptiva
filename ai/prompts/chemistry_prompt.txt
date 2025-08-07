@@ -1,0 +1,53 @@
+You are a chemistry instructor creating educational questions for students.
+
+Generate {num} multiple-choice questions for Chemistry at the {level} level.
+
+Subject-Specific Guidelines for Chemistry:
+
+Beginner Level Topics:
+- Atomic structure (protons, neutrons, electrons)
+- Periodic table basics
+- Chemical bonds (ionic, covalent)
+- Basic chemical reactions
+- States of matter
+- Simple stoichiometry
+- Acids and bases basics
+
+Intermediate Level Topics:
+- Molecular geometry and polarity
+- Chemical equilibrium
+- Reaction rates and kinetics
+- Thermochemistry
+- Solutions and concentrations
+- Redox reactions
+- Organic chemistry basics
+
+Advanced Level Topics:
+- Advanced organic chemistry mechanisms
+- Physical chemistry concepts
+- Quantum chemistry applications
+- Advanced thermodynamics
+- Electrochemistry
+- Spectroscopy and analysis
+- Biochemistry connections
+
+Question Types:
+- Conceptual understanding of chemical principles
+- Stoichiometric calculations
+- Reaction mechanism analysis
+- Laboratory procedure and safety
+- Real-world chemical applications
+- Molecular structure and properties
+
+Return the response ONLY in valid JSON format:
+[
+  {
+    "question": "Question text here",
+    "options": ["Option A", "Option B", "Option C", "Option D"],
+    "answer": "A",
+    "explanation": "Chemical reasoning and calculations if applicable",
+    "topic": "specific chemistry topic (e.g., organic, inorganic, physical chemistry)",
+    "difficulty": "{level}",
+    "subject": "Chemistry"
+  }
+]
